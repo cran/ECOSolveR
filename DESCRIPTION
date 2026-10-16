@@ -1,8 +1,8 @@
 Package: ECOSolveR
 Type: Package
 Title: Embedded Conic Solver in R
-Version: 0.6.1
-Date: 2026-02-18
+Version: 0.6.2
+Date: 2026-10-15
 VignetteBuilder: knitr
 Authors@R: c(person("Anqi", "Fu", role = c("aut"),
 	   	    email = "anqi.fu.1987@gmail.com"),
@@ -26,13 +26,13 @@ Description: R interface to the Embedded COnic Solver (ECOS), an efficient
 	     similar calling conventions.
 License: GPL (>= 3)
 Encoding: UTF-8
-RoxygenNote: 7.3.3
+Config/roxygen2/version: 8.1.0
 NeedsCompilation: yes
-Packaged: 2026-02-18 14:38:55 UTC; naras
+Packaged: 2026-10-16 00:30:37 UTC; naras
 Author: Anqi Fu [aut],
   Balasubramanian Narasimhan [aut, cre],
   Florian Schwendinger [ctb],
   Martin Maechler [ctb]
 Maintainer: Balasubramanian Narasimhan <naras@stat.Stanford.EDU>
 Repository: CRAN
-Date/Publication: 2026-02-18 15:30:02 UTC
+Date/Publication: 2026-10-16 07:30:02 UTC
