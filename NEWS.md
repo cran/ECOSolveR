@@ -1,3 +1,22 @@
+# ECOSolveR 0.7.0
+
+* The bundled ECOS is now 2.0.10, the version the Python interface
+  ships and CVXPY uses. It was 2.0.7.
+
+* Branch and bound no longer takes an infeasible node for a solved
+  one. Small mixed-integer problems that ran to `MI_MAX_ITERS` and
+  returned exit flag 10 with the right answer now return 0.
+
+* The branching settings that ECOS 2.0.10 adds are fixed at the values
+  the Python interface uses: branch on the most infeasible variable,
+  take the node with the best bound next.
+
+* `Authors@R` and the new `inst/COPYRIGHTS` name the authors and
+  copyright holders of the bundled ECOS, AMD and LDL code.
+
+* The source package no longer carries ECOS's own C test suite, which
+  was never compiled.
+
 # ECOSolveR 0.6.2
 
 * Fix wrong mixed-integer solutions from `ECOS_csolve()` with boolean

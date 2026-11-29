@@ -1,8 +1,8 @@
 Package: ECOSolveR
 Type: Package
 Title: Embedded Conic Solver in R
-Version: 0.6.2
-Date: 2026-10-15
+Version: 0.7.0
+Date: 2026-11-29
 VignetteBuilder: knitr
 Authors@R: c(person("Anqi", "Fu", role = c("aut"),
 	   	    email = "anqi.fu.1987@gmail.com"),
@@ -11,8 +11,27 @@ Authors@R: c(person("Anqi", "Fu", role = c("aut"),
 	     person("Florian", "Schwendinger", role = c("ctb"),
 	             email = "FlorianSchwendinger@gmx.at"),
 	     person("Martin", "Maechler", role = "ctb",
-	             email = "maechler@stat.math.ethz.ch")
+	             email = "maechler@stat.math.ethz.ch"),
+	     person("Alexander", "Domahidi", role = c("ctb", "cph"),
+	            comment = "ECOS, bundled in src/ecos"),
+	     person("Han", "Wang", role = c("ctb", "cph"),
+	            comment = "ECOS branch and bound module"),
+	     person("Pascal", "Luescher", role = "ctb",
+	            comment = "branching rules of the ECOS branch and bound module"),
+	     person("Santiago", "Akle", role = c("ctb", "cph"),
+	            comment = "ECOS exponential cone module"),
+	     person("Eric", "Chu", role = c("ctb", "cph"),
+	            comment = "ECOS equilibration module"),
+	     person("Michael", "Grant", role = c("ctb", "cph"),
+	            comment = "ECOS signal handling"),
+	     person("Timothy A.", "Davis", role = c("ctb", "cph"),
+	            comment = "AMD, LDL and SuiteSparse_config, bundled in src/ecos/external"),
+	     person("Patrick R.", "Amestoy", role = c("ctb", "cph"),
+	            comment = "AMD, bundled in src/ecos/external"),
+	     person("Iain S.", "Duff", role = c("ctb", "cph"),
+	            comment = "AMD, bundled in src/ecos/external")
 	   )
+Copyright: file inst/COPYRIGHTS
 SystemRequirements: GNU make
 URL: https://bnaras.github.io/ECOSolveR/
 BugReports: https://github.com/bnaras/ECOSolveR/issues
@@ -26,13 +45,24 @@ Description: R interface to the Embedded COnic Solver (ECOS), an efficient
 	     similar calling conventions.
 License: GPL (>= 3)
 Encoding: UTF-8
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.1
 NeedsCompilation: yes
-Packaged: 2026-10-16 00:30:37 UTC; naras
+Packaged: 2026-11-29 18:28:33 UTC; naras
 Author: Anqi Fu [aut],
   Balasubramanian Narasimhan [aut, cre],
   Florian Schwendinger [ctb],
-  Martin Maechler [ctb]
+  Martin Maechler [ctb],
+  Alexander Domahidi [ctb, cph] (ECOS, bundled in src/ecos),
+  Han Wang [ctb, cph] (ECOS branch and bound module),
+  Pascal Luescher [ctb] (branching rules of the ECOS branch and bound
+    module),
+  Santiago Akle [ctb, cph] (ECOS exponential cone module),
+  Eric Chu [ctb, cph] (ECOS equilibration module),
+  Michael Grant [ctb, cph] (ECOS signal handling),
+  Timothy A. Davis [ctb, cph] (AMD, LDL and SuiteSparse_config, bundled
+    in src/ecos/external),
+  Patrick R. Amestoy [ctb, cph] (AMD, bundled in src/ecos/external),
+  Iain S. Duff [ctb, cph] (AMD, bundled in src/ecos/external)
 Maintainer: Balasubramanian Narasimhan <naras@stat.Stanford.EDU>
 Repository: CRAN
-Date/Publication: 2026-10-16 07:30:02 UTC
+Date/Publication: 2026-11-29 19:30:02 UTC
