@@ -3,6 +3,14 @@
 # Disable implicit rules such as 'make ecos' when 'ecos.o' exists
 .SUFFIXES:
 
+## BEGIN: added by naras
+# The $(LDL) and $(AMD) rules below have several targets and run a sub-make
+# plus `ar -x` once per target. Under parallel make the copies run at the
+# same time and collide on external/amd/libamd.a. Build this directory
+# serially; the sub-makes in external/ still run in parallel.
+.NOTPARALLEL:
+## END: added by naras
+
 # Configuration of make process in ecos.mk
 include ecos.mk
 ## BEGIN: edited by naras
